@@ -1,0 +1,69 @@
+{
+  "trained_at_utc": "2026-11-23T11:45:57Z",
+  "train_data": {
+    "first_date": "2021-08-14",
+    "last_date": "2026-11-08",
+    "n_matches": 1609,
+    "seasons": [
+      "2021/22",
+      "2022/23",
+      "2023/24",
+      "2024/25",
+      "2025/26",
+      "2026/27"
+    ],
+    "warmup_used_for_features_only": [
+      "2017/18",
+      "2018/19",
+      "2019/20",
+      "2020/21"
+    ]
+  },
+  "feature_schema_version": "1.0",
+  "selection_sha256": "61d1ce11b7957697c6de245e2499364ab1c45b740bfd8367bba6d4ba42f34256",
+  "random_seed": 42,
+  "models": {
+    "outcome_primary": "logreg",
+    "outcome_secondary": "dixon_coles",
+    "counts": {
+      "shots": "glm_nb",
+      "shots_on_target": "glm_nb",
+      "corners": "glm_nb",
+      "fouls": "glm_nb",
+      "goals": "glm_poisson",
+      "yellow_cards": "glm_poisson",
+      "red_cards": "league_mean_poisson"
+    }
+  },
+  "libraries": {
+    "python": "3.13.9",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2"
+  },
+  "gate": {
+    "sanity": {
+      "passes": true,
+      "n": 150,
+      "window_first": "2026-04-11",
+      "window_last": "2026-11-08",
+      "logreg_log_loss": 0.9973005579251367,
+      "baseline_log_loss": 1.111094392078944,
+      "bootstrap_vs_baseline": {
+        "n": 150,
+        "mean_diff": -0.11379383415380744,
+        "ci_low": -0.18389794474717117,
+        "ci_high": -0.042788356947094194,
+        "share_boot_a_better": 0.999
+      }
+    }
+  },
+  "promoted": true,
+  "decision": {
+    "promoted": true,
+    "status": "first_model",
+    "reason": "No champion yet; sanity gate passed."
+  },
+  "version": "v20261123T114557Z"
+}
