@@ -1,0 +1,24 @@
+{
+  "frozen_on": "2026-11-23",
+  "frozen_by": "user confirmation after Phase 3 walk-forward on 2023/24 + 2024/25 (validation only)",
+  "protocol": "expanding walk-forward on 2025/26; every block is predicted by models refit on eligible finished matches strictly before it (2021/22 .. 2024/25 plus earlier 2025/26 blocks). 2026/27 and warm-up seasons never used.",
+  "outcome": {
+    "primary": "logreg",
+    "also_reported": ["dixon_coles", "blend_equal"],
+    "blend_components": ["logreg", "dixon_coles", "hgb", "catboost"],
+    "reference": "league_frequency",
+    "calibration": "none"
+  },
+  "counts": {
+    "shots": "glm_nb",
+    "shots_on_target": "glm_nb",
+    "corners": "glm_nb",
+    "fouls": "glm_nb",
+    "goals": "glm_poisson",
+    "yellow_cards": "glm_poisson",
+    "red_cards": "league_mean_poisson"
+  },
+  "count_reference": "league_mean_poisson",
+  "goal_markets": {"model": "dixon_coles", "reference": "base_rate"},
+  "market_benchmark": "bookmaker closing odds, proportional margin removal (benchmark only)"
+}

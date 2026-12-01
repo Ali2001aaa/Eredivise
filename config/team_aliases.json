@@ -1,0 +1,8 @@
+{
+  "_comment": "Maps normalized source spellings to one canonical normalized name. Only spellings actually observed in football-data.co.uk N1 files are listed; extend after reviewing the per-season team list printed by scripts/run_phase1.py.",
+  "for sittard": "fortuna sittard",
+  "nijmegen": "nec nijmegen",
+  "zwolle": "pec zwolle",
+  "heracles": "heracles almelo",
+  "waalwijk": "rkc waalwijk"
+}

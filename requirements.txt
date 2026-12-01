@@ -1,0 +1,13 @@
+# Phase 1 (data pipeline) needs only the first three. Later phases add the rest.
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+# Phase 2+
+scikit-learn>=1.4
+catboost>=1.2
+statsmodels>=0.14
+scipy>=1.11
+matplotlib>=3.8
+plotly>=5.20
+joblib>=1.3
+streamlit>=1.35

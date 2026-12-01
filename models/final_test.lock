@@ -1,0 +1,19 @@
+{
+  "locked_at_utc": "2026-11-22T20:21:41Z",
+  "selection_sha256": "61d1ce11b7957697c6de245e2499364ab1c45b740bfd8367bba6d4ba42f34256",
+  "files": {
+    "outcome": {
+      "path": "C:\\Users\\User\\Desktop\\\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430\\eredivisie_prediction\\data\\processed\\reports\\final_test_oof_outcome.csv",
+      "sha256": "8b73c4e5fe78530a70a3079f4727f40d3cecc491c707a59722338601b6fd51c1"
+    },
+    "counts": {
+      "path": "C:\\Users\\User\\Desktop\\\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430\\eredivisie_prediction\\data\\processed\\reports\\final_test_oof_counts.csv",
+      "sha256": "f38ddc62165bda386d6ed3f324817e81db88dff4f08103d242618a0f224f9fcf"
+    },
+    "markets": {
+      "path": "C:\\Users\\User\\Desktop\\\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043f\u043a\u0430\\eredivisie_prediction\\data\\processed\\reports\\final_test_oof_markets.csv",
+      "sha256": "08e973915481742edfeeebafbc2b6943578914994c1cde56e0dac881e85cf1f0"
+    }
+  },
+  "n_matches_predicted": 301
+}

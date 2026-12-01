@@ -1,0 +1,53 @@
+{
+  "_source": "Hand-derived from the one-shot final test on 2025/26 (paired-bootstrap 95% CIs vs league-mean constant / base rate). Update only after a new, pre-declared evaluation.",
+  "_labels": {
+    "supported": "проверено",
+    "suggestive": "слабый сигнал",
+    "weak": "эффект мал",
+    "none": "не лучше простой средней"
+  },
+  "outcome_1x2": "supported",
+  "goals": {
+    "home": "supported",
+    "away": "supported",
+    "total": "weak"
+  },
+  "shots": {
+    "home": "supported",
+    "away": "supported",
+    "total": "none"
+  },
+  "shots_on_target": {
+    "home": "supported",
+    "away": "supported",
+    "total": "none"
+  },
+  "corners": {
+    "home": "supported",
+    "away": "supported",
+    "total": "none"
+  },
+  "fouls": {
+    "home": "none",
+    "away": "suggestive",
+    "total": "suggestive"
+  },
+  "yellow_cards": {
+    "home": "none",
+    "away": "none",
+    "total": "none"
+  },
+  "red_cards": {
+    "home": "none",
+    "away": "none",
+    "total": "none"
+  },
+  "goal_markets": {
+    "over_1.5": "none",
+    "over_2.5": "none",
+    "over_3.5": "none",
+    "btts": "none"
+  },
+  "_legend": "✅ проверено на отложенном сезоне · ⚠️ слабый сигнал, не подтверждён · ➖ эффект статистически есть, но мал · ⛔ не лучше простой средней по лиге",
+  "vs_bookmakers": "none"
+}

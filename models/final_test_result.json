@@ -1,0 +1,135 @@
+{
+  "season": "2025/26",
+  "verdicts": [
+    {
+      "hypothesis": "H1 primary beats league-frequency baseline",
+      "result": "SUPPORTED",
+      "detail": "log-loss diff -0.0870 (95% CI -0.1316..-0.0383)"
+    },
+    {
+      "hypothesis": "H2 blend_equal vs logreg",
+      "result": "NO DIFFERENCE DETECTED",
+      "detail": "diff +0.0021 (CI -0.0120..+0.0164)"
+    },
+    {
+      "hypothesis": "H2 dixon_coles vs logreg",
+      "result": "NO DIFFERENCE DETECTED",
+      "detail": "diff -0.0126 (CI -0.0333..+0.0080)"
+    },
+    {
+      "hypothesis": "H3 primary vs bookmaker closing odds",
+      "result": "NO DIFFERENCE DETECTED",
+      "detail": "model 0.9352 vs market 0.9265; diff +0.0087 (CI -0.0215..+0.0404); overround 0.038"
+    },
+    {
+      "hypothesis": "H4 shots/home: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.3663 (CI -0.5184..-0.2245); MAE diff -0.6257"
+    },
+    {
+      "hypothesis": "H4 shots/away: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.3386 (CI -0.4587..-0.2207); MAE diff -0.7510"
+    },
+    {
+      "hypothesis": "H4 shots/total: glm_nb vs league_mean_poisson",
+      "result": "NO GAIN DETECTED",
+      "detail": "log-score loss diff -0.0232 (CI -0.0631..+0.0155); MAE diff -0.1373"
+    },
+    {
+      "hypothesis": "H4 shots_on_target/home: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.1413 (CI -0.2052..-0.0773); MAE diff -0.2656"
+    },
+    {
+      "hypothesis": "H4 shots_on_target/away: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.1380 (CI -0.2147..-0.0577); MAE diff -0.1359"
+    },
+    {
+      "hypothesis": "H4 shots_on_target/total: glm_nb vs league_mean_poisson",
+      "result": "NO GAIN DETECTED",
+      "detail": "log-score loss diff -0.0161 (CI -0.0388..+0.0055); MAE diff -0.0251"
+    },
+    {
+      "hypothesis": "H4 corners/home: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.1242 (CI -0.2068..-0.0531); MAE diff -0.1916"
+    },
+    {
+      "hypothesis": "H4 corners/away: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.1642 (CI -0.2415..-0.0890); MAE diff -0.1183"
+    },
+    {
+      "hypothesis": "H4 corners/total: glm_nb vs league_mean_poisson",
+      "result": "NO GAIN DETECTED",
+      "detail": "log-score loss diff +0.0078 (CI -0.0098..+0.0241); MAE diff +0.0275"
+    },
+    {
+      "hypothesis": "H4 fouls/home: glm_nb vs league_mean_poisson",
+      "result": "NO GAIN DETECTED",
+      "detail": "log-score loss diff -0.0228 (CI -0.0624..+0.0122); MAE diff -0.0726"
+    },
+    {
+      "hypothesis": "H4 fouls/away: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT (unexpected)",
+      "detail": "log-score loss diff -0.0571 (CI -0.0890..-0.0250); MAE diff -0.1040"
+    },
+    {
+      "hypothesis": "H4 fouls/total: glm_nb vs league_mean_poisson",
+      "result": "BEATS CONSTANT (unexpected)",
+      "detail": "log-score loss diff -0.0881 (CI -0.1537..-0.0286); MAE diff -0.1637"
+    },
+    {
+      "hypothesis": "H4 goals/home: glm_poisson vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.0717 (CI -0.1082..-0.0354); MAE diff -0.0934"
+    },
+    {
+      "hypothesis": "H4 goals/away: glm_poisson vs league_mean_poisson",
+      "result": "BEATS CONSTANT",
+      "detail": "log-score loss diff -0.0434 (CI -0.0766..-0.0115); MAE diff -0.0670"
+    },
+    {
+      "hypothesis": "H4 goals/total: glm_poisson vs league_mean_poisson",
+      "result": "BEATS CONSTANT (unexpected)",
+      "detail": "log-score loss diff -0.0212 (CI -0.0372..-0.0063); MAE diff -0.0049"
+    },
+    {
+      "hypothesis": "H4 yellow_cards/home: glm_poisson vs league_mean_poisson",
+      "result": "NO GAIN DETECTED",
+      "detail": "log-score loss diff -0.0070 (CI -0.0175..+0.0044); MAE diff -0.0081"
+    },
+    {
+      "hypothesis": "H4 yellow_cards/away: glm_poisson vs league_mean_poisson",
+      "result": "NO GAIN DETECTED",
+      "detail": "log-score loss diff +0.0048 (CI -0.0012..+0.0111); MAE diff +0.0007"
+    },
+    {
+      "hypothesis": "H4 yellow_cards/total: glm_poisson vs league_mean_poisson",
+      "result": "NO GAIN DETECTED",
+      "detail": "log-score loss diff +0.0041 (CI -0.0054..+0.0140); MAE diff +0.0201"
+    },
+    {
+      "hypothesis": "H5 over_1.5",
+      "result": "NO GAIN DETECTED",
+      "detail": "diff -0.0116 (CI -0.0264..+0.0037)"
+    },
+    {
+      "hypothesis": "H5 over_2.5",
+      "result": "NO GAIN DETECTED",
+      "detail": "diff -0.0120 (CI -0.0339..+0.0102)"
+    },
+    {
+      "hypothesis": "H5 over_3.5",
+      "result": "NO GAIN DETECTED",
+      "detail": "diff -0.0080 (CI -0.0312..+0.0163)"
+    },
+    {
+      "hypothesis": "H5 btts",
+      "result": "NO GAIN DETECTED",
+      "detail": "diff -0.0106 (CI -0.0239..+0.0027)"
+    }
+  ]
+}
